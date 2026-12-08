@@ -1,4 +1,5 @@
 # UTS_ML_Dropout
+# kelompok 7
 # Prediksi Risiko Dropout Mahasiswa (UTS Machine Learning, MITI.302)
 
 Klasifikasi biner untuk memprediksi mahasiswa yang berisiko dropout, memakai dataset
